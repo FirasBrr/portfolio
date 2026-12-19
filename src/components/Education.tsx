@@ -5,7 +5,7 @@ const education = [
     degree: "Engineering Degree in Software Engineering",
     school: "Tekup University",
     location: "Tunis, Tunisia",
-    period: "2025 – Present",
+    period: "2024 – Present",
     active: true,
   },
   {

@@ -45,7 +45,7 @@ export default function Nav() {
             </a>
           ))}
           <a
-            href="mailto:fbouraoui77@gmail.com"
+            href="mailto:firas.bouraoui@outlook.com"
             className="font-mono text-xs px-4 py-2 rounded border border-accent/40 text-accent hover:bg-accent/10 transition-all duration-200"
           >
             hire me
