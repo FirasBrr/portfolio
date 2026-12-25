@@ -23,7 +23,7 @@ export default function Footer() {
             LinkedIn
           </a>
           <a
-            href="mailto:fbouraoui77@gmail.com"
+            href="mailto:firas.bouraoui@outlook.com"
             className="font-mono text-xs text-muted hover:text-accent transition-colors"
           >
             Email
